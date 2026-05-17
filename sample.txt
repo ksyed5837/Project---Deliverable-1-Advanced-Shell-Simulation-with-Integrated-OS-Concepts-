@@ -1,0 +1,2 @@
+This is a sample file for the custom shell project.
+The cat command displays this file inside the shell.

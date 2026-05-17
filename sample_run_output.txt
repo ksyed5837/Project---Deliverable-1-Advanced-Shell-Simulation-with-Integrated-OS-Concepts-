@@ -1,0 +1,19 @@
+Welcome to MyShell Deliverable 1. Type 'exit' to quit.
+myshell:/mnt/data/deliverable1_shell$ /mnt/data/deliverable1_shell
+myshell:/mnt/data/deliverable1_shell$ Hello from MyShell
+myshell:/mnt/data/deliverable1_shell$ README.txt
+myshell.py
+sample.txt
+sample_run_output.txt
+screenshots
+myshell:/mnt/data/deliverable1_shell$ Touched file: test.txt
+myshell:/mnt/data/deliverable1_shell$ This is a sample file for the custom shell project.
+The cat command displays this file inside the shell.
+myshell:/mnt/data/deliverable1_shell$ Directory created: demo_folder
+myshell:/mnt/data/deliverable1_shell$ Directory removed: demo_folder
+myshell:/mnt/data/deliverable1_shell$ Started background job [1] PID=5070: sleep 1
+myshell:/mnt/data/deliverable1_shell$ [1] PID=5070 Running - sleep 1
+myshell:/mnt/data/deliverable1_shell$ Bringing job [1] to foreground: sleep 1
+myshell:/mnt/data/deliverable1_shell$ Error: command not found: fakecommand
+myshell:/mnt/data/deliverable1_shell$ cd: no such directory: missing_folder
+myshell:/mnt/data/deliverable1_shell$ Exiting MyShell.
